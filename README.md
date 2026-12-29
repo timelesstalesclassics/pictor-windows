@@ -4,7 +4,7 @@ Bilder aus einer Beschreibung erzeugen – auf der eigenen Grafikkarte, ohne Kon
 Beschreibungen und Bilder bleiben auf dem Rechner.
 
 **Voraussetzungen:** Windows 10 oder 11 (64 Bit), Grafikkarte von AMD oder NVIDIA mit etwa 8 GB Speicher
-und aktuellem Treiber, Prozessor mit AVX2, rund 10 GB freier Platz. Keine Administratorrechte.
+und aktuellem Treiber, Prozessor mit AVX2, rund 10 GB freier Platz (mit Clips 18 GB). Keine Administratorrechte.
 
 ### Installieren und aktualisieren
 
@@ -33,6 +33,9 @@ Motiv, Umgebung, Licht und Stil beschreiben, Format und Größe wählen, „Bild
 Englische Beschreibungen versteht das Modell am genauesten. „4-fach vergrößern“ macht aus einem fertigen
 Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
 
+„Animieren“ macht aus einem Bild einen kurzen Clip (2 bis 5 Sekunden, MP4, ohne Ton). Beim ersten Mal lädt
+Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht.
+
 Geht etwas schief: `pictor.log` und `rechenkern.log` in `%LOCALAPPDATA%\Pictor`.
 
 ### Steuerung durch Claude (Claude Desktop)
@@ -58,4 +61,4 @@ ohne Anfrage oder mit „Claude steuert ×“. Die Verbindung ist nur lokal.
 
 `LIZENZ.txt` und `DRITTANBIETER.txt` liegen jedem Release bei. Der Rechenkern ist
 [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) (MIT). Die Modelle stehen unter
-Apache 2.0 und BSD-3-Clause.
+Apache 2.0, BSD-3-Clause und MIT.
