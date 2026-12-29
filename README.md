@@ -1,2 +1,60 @@
-# pictor-windows
-Pictor für Windows: Bilder aus einer Beschreibung erzeugen, lokal auf der eigenen Grafikkart
+## Pictor für Windows
+
+Bilder aus einer Beschreibung erzeugen – auf der eigenen Grafikkarte, ohne Konto, ohne Kosten je Bild.
+Beschreibungen und Bilder bleiben auf dem Rechner.
+
+**Voraussetzungen:** Windows 10 oder 11 (64 Bit), Grafikkarte von AMD oder NVIDIA mit etwa 8 GB Speicher
+und aktuellem Treiber, Prozessor mit AVX2, rund 10 GB freier Platz. Keine Administratorrechte.
+
+### Installieren und aktualisieren
+
+In **PowerShell** (Startmenü → „PowerShell“) eingeben:
+
+```powershell
+irm https://github.com/timelesstalesclassics/pictor-windows/releases/latest/download/installieren.ps1 | iex
+```
+
+Das Skript prüft die Prüfsummen gegen das Manifest des Releases, legt Pictor nach
+`%LOCALAPPDATA%\Programs\Pictor` und trägt es im Startmenü und unter *Einstellungen → Apps* ein (dort auch
+entfernen). Ist Claude Desktop installiert, fragt es, ob Pictor dort als Verbindung eingetragen werden soll.
+
+Beim ersten Start lädt Pictor nach einem Klick auf „Modelle laden“ einmalig 6,8 GB: die Modelle von
+huggingface.co, den Rechenkern aus diesem Repo. Alles wird mit Prüfsummen geprüft. Danach rechnet Pictor
+ohne Internet.
+
+**Updates:** „Info“ → „Nach Updates suchen“ → „Jetzt aktualisieren“ → „Neu starten“. Pictor lädt nur nach
+Klick und spielt nur Versionen mit gültiger Signatur des Herausgebers ein. „Zurück auf …“ schaltet auf die
+vorige Version.
+
+### Bedienen
+
+Motiv, Umgebung, Licht und Stil beschreiben, Format und Größe wählen, „Bild erzeugen“ (Strg+Enter).
+Englische Beschreibungen versteht das Modell am genauesten. „4-fach vergrößern“ macht aus einem fertigen
+Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
+
+Geht etwas schief: `pictor.log` und `rechenkern.log` in `%LOCALAPPDATA%\Pictor`.
+
+### Steuerung durch Claude (Claude Desktop)
+
+Das Installationsskript trägt die Verbindung auf Wunsch ein. Von Hand: *Einstellungen → Entwickler →
+Konfiguration bearbeiten*, in `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "pictor": {
+      "command": "C:\\Users\\<Name>\\AppData\\Local\\Programs\\Pictor\\pictor.exe",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+Pictor muss geöffnet sein und fragt im Fenster, ob Claude steuern darf. Die Freigabe endet nach 10 Minuten
+ohne Anfrage oder mit „Claude steuert ×“. Die Verbindung ist nur lokal.
+
+### Lizenzen
+
+`LIZENZ.txt` und `DRITTANBIETER.txt` liegen jedem Release bei. Der Rechenkern ist
+[stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) (MIT). Die Modelle stehen unter
+Apache 2.0 und BSD-3-Clause.
