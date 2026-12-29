@@ -2645,3 +2645,8 @@ The GNU General Public License does not permit incorporating your program into p
 Z-Image Turbo (Tongyi-MAI, komprimiert von leejet), Qwen3 4B Instruct 2507 (Alibaba, komprimiert von
 unsloth), Bilddecoder aus FLUX.1 schnell (Black Forest Labs): Apache License 2.0 (Text oben bei shaderc).
 Real-ESRGAN x4plus: BSD-3-Clause, Copyright (c) 2021, Xintao Wang.
+
+Nur für „Animieren“:
+FastWan 2.2 TI2V 5B (FastVideo, auf Grundlage von Wan 2.2 der Alibaba Wan-Gruppe, komprimiert von Green-Sky) und
+UMT5-XXL (Google, komprimiert von city96): Apache License 2.0 (Text oben bei shaderc).
+TAEHV: MIT License, Copyright (c) 2025 Ollin Boer Bohan.
