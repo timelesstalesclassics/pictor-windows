@@ -18,7 +18,8 @@ Das Skript prüft die Prüfsummen gegen das Manifest des Releases, legt Pictor n
 `%LOCALAPPDATA%\Programs\Pictor` und trägt es im Startmenü und unter *Einstellungen → Apps* ein (dort auch
 entfernen). Ist Claude Desktop installiert, fragt es, ob Pictor dort als Verbindung eingetragen werden soll.
 
-Beim ersten Start lädt Pictor nach einem Klick auf „Modelle laden“ einmalig 6,8 GB: die Modelle von
+Ab dem ersten Start lädt Pictor im Hintergrund von selbst einmalig 6,8 GB (nur solange es geöffnet ist;
+beim nächsten Start geht es weiter). Bilder lassen sich schon einreihen, sie starten danach. Geladen werden die Modelle von
 huggingface.co, den Rechenkern aus diesem Repo. Alles wird mit Prüfsummen geprüft. Danach rechnet Pictor
 ohne Internet.
 
