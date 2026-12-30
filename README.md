@@ -37,6 +37,10 @@ Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
 Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht. „Verlängern“ rechnet einen Clip ab seinem letzten Bild weiter (bis
 30 Sekunden), „Endlosschleife“ macht ihn in Sekunden endlos: vor und zurück oder weich überblendet.
 
+„Haus (IFC)“ macht aus dem Bild eines Hauses ein Gebäudemodell: je Geschoss sechs Punkte auf die Hausecken
+ziehen, Fenster als Rahmen aufziehen, Material, Dach und Höhe wählen. „Im IFC Viewer öffnen“ legt die Datei
+neben das Bild und zeigt sie an. Die Maße sind geschätzt und ersetzen kein Aufmaß.
+
 Geht etwas schief: `pictor.log` und `rechenkern.log` in `%LOCALAPPDATA%\Pictor`.
 
 ### Steuerung durch Claude (Claude Desktop)
