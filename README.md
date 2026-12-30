@@ -4,7 +4,7 @@ Bilder aus einer Beschreibung erzeugen – auf der eigenen Grafikkarte, ohne Kon
 Beschreibungen und Bilder bleiben auf dem Rechner.
 
 **Voraussetzungen:** Windows 10 oder 11 (64 Bit), Grafikkarte von AMD oder NVIDIA mit etwa 8 GB Speicher
-und aktuellem Treiber, Prozessor mit AVX2, rund 10 GB freier Platz (mit Clips 18 GB). Keine Administratorrechte.
+und aktuellem Treiber, Prozessor mit AVX2, rund 10 GB freier Platz (mit Clips 18 GB, mit Hauserkennung noch 6 GB mehr). Keine Administratorrechte.
 
 ### Installieren und aktualisieren
 
@@ -23,7 +23,7 @@ beim nächsten Start geht es weiter). Bilder lassen sich schon einreihen, sie st
 huggingface.co, den Rechenkern aus diesem Repo. Alles wird mit Prüfsummen geprüft. Danach rechnet Pictor
 ohne Internet.
 
-**Updates:** „Info“ → „Nach Updates suchen“ → „Jetzt aktualisieren“ → „Neu starten“. Pictor lädt nur nach
+**Updates:** „?“ (Hilfe) → „Nach Updates suchen“ → „Jetzt aktualisieren“ → „Neu starten“. Pictor lädt nur nach
 Klick und spielt nur Versionen mit gültiger Signatur des Herausgebers ein. „Zurück auf …“ schaltet auf die
 vorige Version.
 
@@ -37,11 +37,12 @@ Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
 Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht. „Verlängern“ rechnet einen Clip ab seinem letzten Bild weiter (bis
 30 Sekunden), „Endlosschleife“ macht ihn in Sekunden endlos: vor und zurück oder weich überblendet.
 
-„Haus (IFC)“ macht aus dem Bild eines Hauses ein Gebäudemodell: je Geschoss sechs Punkte auf die Hausecken
-ziehen, Fenster als Rahmen aufziehen, Material, Dach und Höhe wählen. „Im IFC Viewer öffnen“ legt die Datei
+„Haus (IFC)“ macht aus dem Bild eines Hauses ein Gebäudemodell. „Automatisch erkennen“ setzt Ecken, Geschosse und
+Fenster mit einem Sehmodell auf deinem Rechner (lädt einmalig 5,8 GB, danach etwa eine Minute je Haus). Alles lässt
+sich nachziehen oder ganz von Hand setzen: sechs Punkte je Geschoss auf die Hausecken, Fenster als Rahmen. „Im IFC Viewer öffnen“ legt die Datei
 neben das Bild und zeigt sie an. Die Maße sind geschätzt und ersetzen kein Aufmaß.
 
-Geht etwas schief: `pictor.log` und `rechenkern.log` in `%LOCALAPPDATA%\Pictor`.
+Geht etwas schief: `pictor.log`, `rechenkern.log` und `sehen.log` in `%LOCALAPPDATA%\Pictor`.
 
 ### Steuerung durch Claude (Claude Desktop)
 
