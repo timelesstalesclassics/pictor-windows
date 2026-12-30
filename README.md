@@ -34,7 +34,8 @@ Englische Beschreibungen versteht das Modell am genauesten. „4-fach vergröße
 Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
 
 „Animieren“ macht aus einem Bild einen kurzen Clip (2 bis 5 Sekunden, MP4, ohne Ton). Beim ersten Mal lädt
-Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht.
+Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht. „Verlängern“ rechnet einen Clip ab seinem letzten Bild weiter (bis
+30 Sekunden), „Endlosschleife“ macht ihn in Sekunden endlos: vor und zurück oder weich überblendet.
 
 Geht etwas schief: `pictor.log` und `rechenkern.log` in `%LOCALAPPDATA%\Pictor`.
 
