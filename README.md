@@ -37,6 +37,13 @@ Bild eines in 4K und mehr. Die Bilder liegen unter *Bilder\Pictor*.
 Pictor dafür nach Bestätigung einmalig weitere 7,9 GB; wer nur Bilder macht, braucht sie nicht. „Verlängern“ rechnet einen Clip ab seinem letzten Bild weiter (bis
 30 Sekunden), „Endlosschleife“ macht ihn in Sekunden endlos: vor und zurück oder weich überblendet.
 
+„Ausbessern“ öffnet ein Bild zum Nachbessern: Rahmen um die Stelle ziehen, dann „Entfernen“ (baut sie aus der Umgebung nach,
+dauert Sekunden) oder beschreiben, was dort stattdessen sein soll, und „Ersetzen“. Dafür lädt Pictor einmalig ein
+Zusatzmodell (2 GB). Am besten auf Englisch, mit Stil und
+Licht des Bildes, und nur ein Ding auf einmal; „solid walls“ wirkt besser als „windowless“. Mit Umschalt lassen sich mehrere Stellen
+markieren und zusammen entfernen. Folgt das Neue zu sehr den Nachbarn (Giebeldach statt flachem Dach), hilft „Wie beschrieben“. Außerhalb der Stelle bleibt alles gleich, und das Original bleibt erhalten. Bilder von der Festplatte (PNG,
+JPEG) holt „Bild öffnen …“ in die Galerie.
+
 „Haus (IFC)“ macht aus dem Bild eines Hauses ein Gebäudemodell. „Automatisch erkennen“ setzt Ecken, Geschosse und
 Fenster mit einem Sehmodell auf deinem Rechner (lädt einmalig 5,8 GB, danach etwa eine Minute je Haus). Alles lässt
 sich nachziehen oder ganz von Hand setzen: sechs Punkte je Geschoss auf die Hausecken, Fenster als Rahmen. „Im IFC Viewer öffnen“ legt die Datei
