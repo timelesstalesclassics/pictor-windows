@@ -3027,3 +3027,6 @@ TAEHV: MIT License, Copyright (c) 2025 Ollin Boer Bohan.
 
 Nur für „Haus automatisch erkennen“:
 Qwen3-VL 8B Instruct (Alibaba): Apache License 2.0 (Text oben bei shaderc).
+
+Nur für „Ersetzen“ beim Ausbessern:
+Z-Image-Turbo-Fun-Controlnet-Union 2.1 lite (Alibaba PAI): Apache License 2.0 (Text oben bei shaderc).
