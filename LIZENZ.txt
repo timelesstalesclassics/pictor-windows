@@ -1,6 +1,6 @@
 Pictor - Lizenz (Freeware)
 
-Copyright (c) 2026 timelesstalesclassics. Alle Rechte vorbehalten.
+Copyright (c) 2027 timelesstalesclassics. Alle Rechte vorbehalten.
 
 1. Nutzung
    Sie dürfen Pictor kostenlos nutzen, privat und gewerblich, auf beliebig vielen
@@ -31,7 +31,7 @@ Copyright (c) 2026 timelesstalesclassics. Alle Rechte vorbehalten.
 ------------------------------------------------------------------------------------------
 Pictor - Licence (freeware), short English version
 
-Copyright (c) 2026 timelesstalesclassics. All rights reserved.
+Copyright (c) 2027 timelesstalesclassics. All rights reserved.
 
 You may use Pictor free of charge, for private and commercial purposes, on any number
 of your own devices. Please do not redistribute it yourself; refer to the official source
